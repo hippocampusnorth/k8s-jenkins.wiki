@@ -7,8 +7,8 @@ kubectl create namespace
 kind: ServiceAccount  
 metadata:  
   name: sa-jenkins`
-kubectl create -f sa.yaml   
-kubectl create clusterrolebinding jenkins --clusterrole cluster-admin --serviceaccount=jenkins:sa-jenkins  
+**kubectl create -f sa.yaml   **
+**kubectl create clusterrolebinding jenkins --clusterrole cluster-admin --serviceaccount=jenkins:sa-jenkins ** 
 3. create jenkins 
 `apiVersion: extensions/v1beta1
 kind: Deployment
@@ -44,11 +44,11 @@ spec:
         nfs:
           server: 10.93.71.9 
           path: "/usr1/nfs/k8s/jenkins/home"
-# [END jenkins_deployment]`
+\# [END jenkins_deployment]`
 
-kubectl create -f jenkins.yaml  
+`kubectl create -f jenkins.yaml  `
 4. create service   
-`# [START jenkins_service_ui]
+`\# [START jenkins_service_ui]
 ---
   kind: Service
   apiVersion: v1
@@ -68,8 +68,8 @@ kubectl create -f jenkins.yaml
         port: 50000
         targetPort: 50000
         name: slaves 
-# [END jenkins_service_ui]`
-kubectl create -f service_jenkins.yaml
+\# [END jenkins_service_ui]`
+** kubectl create -f service_jenkins.yaml **
 5. kubernetes 配置
 jenkins url配置 jenkins service cluster ip:8080  
 kubernetes namespace 配置 jenkins
