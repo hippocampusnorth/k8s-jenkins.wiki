@@ -70,7 +70,7 @@ spec:
         name: slaves 
 \# [END jenkins_service_ui]`
 ** kubectl create -f service_jenkins.yaml **
-5. kubernetes 配置
+5. kubernetes 配置  
 jenkins url配置 jenkins service cluster ip:8080  
-kubernetes namespace 配置 jenkins
-credentials 配置 sa-jenkins （kubernetes service account）
+kubernetes namespace 配置 jenkins  
+credentials 配置 sa-jenkins （kubernetes service account） 
