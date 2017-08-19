@@ -46,8 +46,8 @@ spec:
           path: "/usr1/nfs/k8s/jenkins/home"
 \# [END jenkins_deployment]`
 
-`kubectl create -f jenkins.yaml  `
-4. create service   
+`kubectl create -f jenkins.yaml  `  
+4. create service  
 `\# [START jenkins_service_ui]
 ---
   kind: Service
