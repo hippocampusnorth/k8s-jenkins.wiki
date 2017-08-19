@@ -1,6 +1,6 @@
 Welcome to the k8s-jenkins wiki!
 
-1. create namespace
+1. create namespace  
 kubectl create namespace
 2. create service account  
 `apiVersion: v1  
