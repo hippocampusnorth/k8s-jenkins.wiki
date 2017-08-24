@@ -3,6 +3,7 @@ Welcome to the k8s-jenkins wiki!
 1. create namespace  
 kubectl create namespace
 2. create service account  
+sa.yaml:  
 > apiVersion: v1  
 > kind: ServiceAccount  
 > metadata:  
