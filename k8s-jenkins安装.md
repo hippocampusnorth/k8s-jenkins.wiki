@@ -8,8 +8,8 @@ kind: ServiceAccount
 metadata:  
   name: sa-jenkins
 `  
-**kubectl create -f sa.yaml   **
-**kubectl create clusterrolebinding jenkins --clusterrole cluster-admin --serviceaccount=jenkins:sa-jenkins ** 
+`kubectl create -f sa.yaml`  
+`kubectl create clusterrolebinding jenkins --clusterrole cluster-admin --serviceaccount=jenkins:sa-jenkins`  
 3. create jenkins 
 `apiVersion: extensions/v1beta1
 kind: Deployment
