@@ -3,11 +3,11 @@ Welcome to the k8s-jenkins wiki!
 1. create namespace  
 kubectl create namespace
 2. create service account  
-`apiVersion: v1  
-kind: ServiceAccount  
-metadata:  
-  name: sa-jenkins
-`  
+> apiVersion: v1  
+> kind: ServiceAccount  
+> metadata:  
+>   name: sa-jenkins
+ 
 `kubectl create -f sa.yaml`  
 `kubectl create clusterrolebinding jenkins --clusterrole cluster-admin --serviceaccount=jenkins:sa-jenkins`  
 3. create jenkins 
