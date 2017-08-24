@@ -51,6 +51,7 @@ kubectl create namespace
 > #[END jenkins_deployment]
 
 `kubectl create -f jenkins.yaml  `  
+
 4. create service  
 > #service_jenkins.yaml:
 > #[START jenkins_service_ui]
@@ -75,6 +76,6 @@ kubectl create namespace
 > #[END jenkins_service_ui]  
 `kubectl create -f service_jenkins.yaml `  
 5. kubernetes 配置  
-jenkins url配置 jenkins service cluster ip:8080  
-kubernetes namespace 配置 jenkins  
-credentials 配置 sa-jenkins （kubernetes service account） 
+jenkins url配置: `jenkins service cluster ip:8080  `  
+kubernetes namespace 配置: `jenkins  `  
+credentials 配置: `sa-jenkins （kubernetes service account） `
