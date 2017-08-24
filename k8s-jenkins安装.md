@@ -48,7 +48,7 @@ kubectl create namespace
 >         nfs:
 >           server: 10.93.71.9 
 >           path: "/usr1/nfs/k8s/jenkins/home"
-> # [END jenkins_deployment]
+> #[END jenkins_deployment]
 
 `kubectl create -f jenkins.yaml  `  
 4. create service  
@@ -72,7 +72,7 @@ kubectl create namespace
 >         port: 50000
 >         targetPort: 50000
 >         name: slaves 
-> # [END jenkins_service_ui]
+> #[END jenkins_service_ui]
 `kubectl create -f service_jenkins.yaml `
 5. kubernetes 配置  
 jenkins url配置 jenkins service cluster ip:8080  
