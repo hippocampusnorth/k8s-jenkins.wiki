@@ -7,7 +7,7 @@ kubectl create namespace
 kind: ServiceAccount  
 metadata:  
   name: sa-jenkins
-`
+`  
 **kubectl create -f sa.yaml   **
 **kubectl create clusterrolebinding jenkins --clusterrole cluster-admin --serviceaccount=jenkins:sa-jenkins ** 
 3. create jenkins 
