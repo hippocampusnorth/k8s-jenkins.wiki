@@ -48,7 +48,7 @@ kubectl create namespace
 >         nfs:
 >           server: 10.93.71.9 
 >           path: "/usr1/nfs/k8s/jenkins/home"
-> \# [END jenkins_deployment]
+> # [END jenkins_deployment]
 
 `kubectl create -f jenkins.yaml  `  
 4. create service  
