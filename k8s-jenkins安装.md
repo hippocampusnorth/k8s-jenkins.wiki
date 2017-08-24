@@ -72,8 +72,8 @@ kubectl create namespace
 >         port: 50000
 >         targetPort: 50000
 >         name: slaves 
-> #[END jenkins_service_ui]
-`kubectl create -f service_jenkins.yaml `
+> #[END jenkins_service_ui]  
+`kubectl create -f service_jenkins.yaml `  
 5. kubernetes 配置  
 jenkins url配置 jenkins service cluster ip:8080  
 kubernetes namespace 配置 jenkins  
